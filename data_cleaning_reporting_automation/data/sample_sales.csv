@@ -1,0 +1,9 @@
+order_id,customer,region,product,quantity,unit_price,order_date
+1001,  Ananya  ,South,Laptop,1,55000,2026-01-05
+1002,Rahul,West,Mouse,2,650,2026-01-06
+1003,Ananya,South,Keyboard,1,1200,2026-01-07
+1004,Meera,East,Monitor,1,12500,2026-01-08
+1004,Meera,East,Monitor,1,12500,2026-01-08
+1005,,North,Mouse,,650,2026-01-09
+1006,Rahul,West,Laptop,1,55000,not-a-date
+1007,Divya,South,Keyboard,2,1200,2026-01-10
